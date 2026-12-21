@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "frostopt",
+  "version": "${version}",
+  "name": "FrostOpt",
+  "description": "Standalone client-side performance and rendering optimizations.",
+  "authors": [
+    "gEr123353"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.frostopt.FrostOptClient"
+    ]
+  },
+  "mixins": [
+    "frostopt.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/frostopt/icon.png"
+}
