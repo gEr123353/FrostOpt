@@ -10,7 +10,7 @@
 ## 📋 Требования
 * **Minecraft:** `1.21.4`
 * **Загрузчик:** [Fabric Loader](https://fabricmc.net)
-* **Зависимости:** [Fabric API](https://modrinth.com)
+* **Зависимости:** [Fabric API](https://modrinth.com/mod/fabric-api/version/0.119.4+1.21.4)
 
 ## 📥 Установка
 1. Установите **Fabric** для Minecraft 1.21.4.
