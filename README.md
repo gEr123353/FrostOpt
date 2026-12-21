@@ -14,7 +14,7 @@
 
 ## 📥 Установка
 1. Установите **Fabric** для Minecraft 1.21.4.
-2. Скачайте последнюю версию файла `frostopt-fabric-1.21.4.jar` во вкладке **[Releases](https://github.com)**.
+2. Скачайте последнюю версию файла `frostopt-fabric-1.21.4.jar` во вкладке **[Releases](https://github.com/gEr123353/FrostOpt/releases/tag/v1.0.0-on-publish)**.
 3. Переместите скачанный `.jar` файл в папку `.minecraft/mods`.
 4. Запустите игру.
 
