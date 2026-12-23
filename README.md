@@ -8,13 +8,13 @@
 * Совместимость с популярными модами (Sodium, Lithium и др.).
 
 ## 📋 Требования
-* **Minecraft:** `1.21.4`
+* **Minecraft:** `1.21.4 - 1.21.11`
 * **Загрузчик:** [Fabric Loader](https://fabricmc.net)
-* **Зависимости:** [Fabric API](https://modrinth.com/mod/fabric-api/version/0.119.4+1.21.4)
+* **Зависимости:** [Fabric API](https://modrinth.com/mod/fabric-api)
 
 ## 📥 Установка
 1. Установите **Fabric** для Minecraft 1.21.4.
-2. Скачайте последнюю версию файла `frostopt-fabric-1.21.4.jar` во вкладке **[Releases](https://github.com/gEr123353/FrostOpt/releases/tag/v1.0.0-on-publish)**.
+2. Скачайте последнюю версию файла `frostopt-fabric-1.21.4.jar - frostopt-fabric-1.21-11-0.4.0.jar` во вкладке **[Releases](https://github.com/gEr123353/FrostOpt/releases/tag/v1.0.0-on-publish)**.
 3. Переместите скачанный `.jar` файл в папку `.minecraft/mods`.
 4. Запустите игру.
 
