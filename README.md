@@ -5,7 +5,7 @@
 **Легкий мод для оптимизации производительности Minecraft на загрузчике Fabric**
 
 [![Modrinth](https://shields.io)](https://modrinth.com/mod/frostopt)
-[![CurseForge](https://shields.io)](https://www.curseforge.com/minecraft/mc-mods/frostopt)
+[![CurseForge](https://shields.io)](https://www.curseforge.com/minecraft/mc-mods/frostopt/preview)
 [![GitHub Releases](https://shields.io)](https://github.com/gEr123353/FrostOpt/releases)
 
 </div>
