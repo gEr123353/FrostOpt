@@ -8,10 +8,6 @@
 [![CurseForge](https://shields.io)](https://www.curseforge.com/minecraft/mc-mods/frostopt/preview)
 [![GitHub Releases](https://shields.io)](https://github.com/gEr123353/FrostOpt/releases/tag/v1.0-on-publish)
 
-![Minecraft](https://shields.io)
-![Loader](https://shields.io)
-![License](https://shields.io)
-
 </div>
 
 ---
