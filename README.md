@@ -4,9 +4,9 @@
 
 **Легкий мод для оптимизации производительности Minecraft на загрузчике Fabric**
 
-[![Modrinth](https://shields.io)](https://modrinth.com/mod/frostopt)https://modrinth.com/mod/frostopt
-[![CurseForge](https://shields.io)](https://www.curseforge.com/minecraft/mc-mods/frostopt/preview)
-[![GitHub Releases](https://shields.io)](https://github.com/gEr123353/FrostOpt/releases/tag/v1.0-on-publish)
+[![Modrinth](https://shields.io)](https://modrinth.com/mod/frostopt)
+[![CurseForge](https://shields.io)](https://www.curseforge.com/minecraft/mc-mods/frostopt)
+[![GitHub Releases](https://shields.io)](https://github.com/gEr123353/FrostOpt/releases)
 
 </div>
 
@@ -29,9 +29,9 @@
 ## 📥 Установка
 1. Установите **Fabric Loader** для Minecraft `1.21.4`.
 2. Скачайте **FrostOpt** с удобной для вас площадки:
-   * [Страница на Modrinth](https://modrinth.com)
-   * [Страница на CurseForge](https://curseforge.com)
-   * [Раздел Releases на GitHub](https://github.com)
+   * [Страница на Modrinth](https://modrinth.com/mod/frostopt)
+   * [Страница на CurseForge](https://www.curseforge.com/minecraft/mc-mods/frostopt)
+   * [Раздел Releases на GitHub](https://github.com/gEr123353/FrostOpt/releases)
 3. Скачайте и добавьте библиотеку **[Fabric API](https://modrinth.com)**.
 4. Переместите оба `.jar` файла в папку `.minecraft/mods` и запустите игру.
 
