@@ -6,7 +6,7 @@
 
 [![Modrinth](https://shields.io)](https://modrinth.com/mod/frostopt)
 [![CurseForge](https://shields.io)](https://www.curseforge.com/minecraft/mc-mods/frostopt/preview)
-[![GitHub Releases](https://shields.io)](https://github.com/gEr123353/FrostOpt/releases)
+[![GitHub Releases](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/gEr123353/FrostOpt/releases)
 
 </div>
 
@@ -24,7 +24,7 @@
 | :--- | :--- |
 | **Minecraft** | `1.21.4` |
 | **Загрузчик** | [Fabric Loader](https://fabricmc.net) |
-| **Обязательная библиотека** | [Fabric API](https://modrinth.com) |
+| **Обязательная библиотека** | [Fabric API](https://modrinth.com/mod/fabric-api/version/0.119.4+1.21.4) |
 
 ## 📥 Установка
 1. Установите **Fabric Loader** для Minecraft `1.21.4`.
@@ -32,7 +32,7 @@
    * [Страница на Modrinth](https://modrinth.com/mod/frostopt)
    * [Страница на CurseForge](https://www.curseforge.com/minecraft/mc-mods/frostopt)
    * [Раздел Releases на GitHub](https://github.com/gEr123353/FrostOpt/releases)
-3. Скачайте и добавьте библиотеку **[Fabric API](https://modrinth.com)**.
+3. Скачайте и добавьте библиотеку **[Fabric API](https://modrinth.com/mod/fabric-api/version/0.119.4+1.21.4)**.
 4. Переместите оба `.jar` файла в папку `.minecraft/mods` и запустите игру.
 
 ## 🛠 Сборка из исходного кода
